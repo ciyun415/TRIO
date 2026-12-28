@@ -1,6 +1,8 @@
-# TRIO
+# TRIOKU Talk
 
-TRIO 是一個簡單的聊天群組。
+（原名 TRIO，2026-12-29 改名；網址 trio.ciyun.uk 與 GitHub repo 名稱不變）
+
+TRIOKU Talk 是一個簡單的聊天群組。
 
 建立自己的群組、用邀請連結邀朋友加入。
 
@@ -15,12 +17,12 @@ TRIO 是一個簡單的聊天群組。
 - 群組管理指令：`/promoted` `/demotion` `/mute` `/kick` `/ban` `/unban` `/invite` `/notify` `/history` `/nickname`
 - 置頂訊息、檢舉（附前後各 5 則上下文）、用戶協議與隱私協議
 - 訊息與附件加密保存；更新／全站公告即時彈窗提醒
-- Trio+：檔案上限 250MB、藍勾勾、自訂頻道 id（敬請期待）
+- TRIOKU Talk+：檔案上限 250MB、藍勾勾、自訂頻道 id（敬請期待）
 
 ## Android App
 
 到 [Releases](https://github.com/ciyun415/TRIO/releases) 下載最新 APK 安裝即可，
-開啟直接進入 TRIO，支援推播通知。App 內「檢查更新」會比對本 repo 最新 Release。
+開啟直接進入 TRIOKU Talk，支援推播通知。App 內「檢查更新」會比對本 repo 最新 Release。
 
 - 套件名：`uk.ciyun.trio`
 - 目前版本：1.0.0
