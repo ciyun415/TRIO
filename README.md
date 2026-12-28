@@ -9,15 +9,25 @@ TRIOKU Talk 是一個簡單的聊天群組。
 👉 **開始使用：https://trio.ciyun.uk/**  
 📖 介紹頁：https://trio.ciyun.uk/about
 
+![TRIOKU Talk 介紹圖](assets/trioku-main.png)
+
 ## 功能
 
-- 建立群組、用限時邀請連結邀朋友加入（非邀請不能進入他人群組）
+- 建立群組、用邀請連結邀朋友加入（同一群組 24 小時內同一條連結、不限使用次數；非邀請不能進入他人群組）
 - 圖片與檔案上傳（免費 25MB／檔，圖片自動壓縮）
 - 回覆、@ 標註、推播通知、郵件通知設定
-- 群組管理指令：`/promoted` `/demotion` `/mute` `/kick` `/ban` `/unban` `/invite` `/notify` `/history` `/nickname`
+- 群組管理指令：`/promoted` `/demotion` `/mute` `/kick` `/ban` `/unban` `/invite` `/notify` `/history` `/nickname` `/transfer` `/deletechannel` `/leave`
 - 置頂訊息、檢舉（附前後各 5 則上下文）、用戶協議與隱私協議
 - 訊息與附件加密保存；更新／全站公告即時彈窗提醒
-- TRIOKU Talk+：檔案上限 250MB、藍勾勾、自訂頻道 id（敬請期待）
+- TRIOKU Talk+：檔案上限 250MB、藍勾勾、自訂頻道 id（月費 NT$49、年費 NT$490，購買方式敬請期待）
+
+## 功能一覽
+
+![聊天不漏接](assets/TRIOKU-01-chat.png)
+
+![分享更輕鬆](assets/TRIOKU-02-files.png)
+
+![群組由你管理](assets/TRIOKU-03-groups.png)
 
 ## Android App
 
